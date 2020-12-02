@@ -1,5 +1,5 @@
 Inherit from PAPIView
-implement Interface IPAPIView
+implement Interface IPAPIView, ITranslatableView
 
 Needs:
   CTOR() { InitializeComponent(); }
